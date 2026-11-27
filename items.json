@@ -1,21 +1,10 @@
 {
-  "version": "2026-11-20",
-  "updated": "2026-11-20T01:07:46.704Z",
+  "version": "2026-11-27",
+  "updated": "2026-11-27T02:05:13.389Z",
   "source": "https://github.com/SzyMig/Rust-item-list-JSON",
   "count": 1317,
   "added": [],
-  "removed": [
-    "2module car",
-    "2module car chassis",
-    "3module car",
-    "3module car chassis",
-    "4module car",
-    "4module car chassis",
-    "advancedblueprintfragment",
-    "basicblueprintfragment",
-    "charity.plushie.05",
-    "mini fridge"
-  ],
+  "removed": [],
   "items": [
     {
       "name": "#barricade.sandbags.half",

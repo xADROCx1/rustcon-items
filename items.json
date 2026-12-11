@@ -1,9 +1,15 @@
 {
-  "version": "2026-12-04",
-  "updated": "2026-12-04T09:52:49.669Z",
+  "version": "2026-12-11",
+  "updated": "2026-12-11T09:37:31.537Z",
   "source": "https://github.com/SzyMig/Rust-item-list-JSON",
-  "count": 1317,
-  "added": [],
+  "count": 1322,
+  "added": [
+    "lock.code.cobalt",
+    "vest.metal.cobalt",
+    "door.hinged.metal.founders",
+    "door.double.hinged.metal.founders",
+    "tattoochair"
+  ],
   "removed": [],
   "items": [
     {
@@ -1785,6 +1791,20 @@
       "icon": "https://cdn.rusthelp.com/images/public/coal.png"
     },
     {
+      "name": "Cobalt Codelock",
+      "shortname": "lock.code.cobalt",
+      "id": 890463581,
+      "category": "Construction",
+      "icon": "https://cdn.rusthelp.com/images/public/lock.code.cobalt.png"
+    },
+    {
+      "name": "Cobalt Metal Chest Plate",
+      "shortname": "vest.metal.cobalt",
+      "id": 1561043322,
+      "category": "Attire",
+      "icon": "https://cdn.rusthelp.com/images/public/vest.metal.cobalt.png"
+    },
+    {
       "name": "Cockpit Vehicle Module",
       "shortname": "vehicle.1mod.cockpit",
       "id": -1501451746,
@@ -2875,6 +2895,20 @@
       "id": 1023919015,
       "category": "Items",
       "icon": "https://cdn.rusthelp.com/images/public/component.box.food.large.png"
+    },
+    {
+      "name": "Founders Sheet Metal Door",
+      "shortname": "door.hinged.metal.founders",
+      "id": 814903778,
+      "category": "Construction",
+      "icon": "https://cdn.rusthelp.com/images/public/door.hinged.metal.founders.png"
+    },
+    {
+      "name": "Founders Sheet Metal Double Door",
+      "shortname": "door.double.hinged.metal.founders",
+      "id": -192352627,
+      "category": "Construction",
+      "icon": "https://cdn.rusthelp.com/images/public/door.double.hinged.metal.founders.png"
     },
     {
       "name": "Fragmentation Mortar Shell",
@@ -8216,6 +8250,13 @@
       "id": 2019042823,
       "category": "Component",
       "icon": "https://cdn.rusthelp.com/images/public/tarp.png"
+    },
+    {
+      "name": "Tattoo Chair",
+      "shortname": "tattoochair",
+      "id": -73737680,
+      "category": "Items",
+      "icon": "https://cdn.rusthelp.com/images/public/tattoochair.png"
     },
     {
       "name": "Taxi Vehicle Module",

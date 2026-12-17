@@ -1,15 +1,9 @@
 {
-  "version": "2026-12-11",
-  "updated": "2026-12-11T09:37:31.537Z",
+  "version": "2026-12-17",
+  "updated": "2026-12-17T22:42:36.847Z",
   "source": "https://github.com/SzyMig/Rust-item-list-JSON",
   "count": 1322,
-  "added": [
-    "lock.code.cobalt",
-    "vest.metal.cobalt",
-    "door.hinged.metal.founders",
-    "door.double.hinged.metal.founders",
-    "tattoochair"
-  ],
+  "added": [],
   "removed": [],
   "items": [
     {

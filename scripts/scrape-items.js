@@ -35,6 +35,29 @@ const ICON_SHORTNAME_OVERRIDES = {
   'parachute.deployed': 'parachute'
 };
 
+// New items can reach the catalog before their artwork reaches RustHelp.
+// Retry the original URL on every update so the exact icon takes over automatically.
+const PENDING_ICONS = new Map([
+  ['box.hazmat.large', 'box.wooden.large'],
+  ['hazmat.pickaxe', 'pickaxe'],
+  ['hazmat.door.hinged.metal', 'door.hinged.metal'],
+  ['hat.nutcracker', 'metal.facemask'],
+  ['rock.sculptable.ice', 'sculpture.ice'],
+  ['rock.sculptable', 'rock']
+]);
+
+async function resolvePendingIcons(items) {
+  const pending = items.filter(item => PENDING_ICONS.has(item.shortname));
+  await Promise.all(pending.map(async item => {
+    const response = await fetch(item.icon, { method: 'HEAD', signal: AbortSignal.timeout(10000) });
+    if (response.status === 404 || response.status === 410) {
+      const fallback = PENDING_ICONS.get(item.shortname);
+      item.icon = ICON_BASE + encodeURIComponent(fallback) + '.png';
+      console.log(`Missing artwork for ${item.shortname}, using ${fallback}`);
+    }
+  }));
+}
+
 function fetchJson(url) {
   return new Promise((resolve, reject) => {
     https.get(url, { headers: { 'User-Agent': 'rustcon-items-bot' } }, res => {
@@ -102,6 +125,7 @@ function buildItems(src) {
     console.log('Source items:', src.length);
 
     const items = buildItems(src);
+    await resolvePendingIcons(items);
     console.log('Kept items:', items.length);
 
     // Diff against previous items.json (if any) to surface changes in CI logs

@@ -1,9 +1,16 @@
 {
-  "version": "2026-12-17",
-  "updated": "2026-12-17T22:42:36.847Z",
+  "version": "2026-12-24",
+  "updated": "2026-12-24T23:37:39.183Z",
   "source": "https://github.com/SzyMig/Rust-item-list-JSON",
-  "count": 1322,
-  "added": [],
+  "count": 1328,
+  "added": [
+    "box.hazmat.large",
+    "hazmat.pickaxe",
+    "hazmat.door.hinged.metal",
+    "hat.nutcracker",
+    "rock.sculptable.ice",
+    "rock.sculptable"
+  ],
   "removed": [],
   "items": [
     {
@@ -3353,11 +3360,32 @@
       "icon": "https://cdn.rusthelp.com/images/public/hatchet.png"
     },
     {
+      "name": "Hazmat Large Wood Box",
+      "shortname": "box.hazmat.large",
+      "id": -319568761,
+      "category": "Items",
+      "icon": "https://cdn.rusthelp.com/images/public/box.wooden.large.png"
+    },
+    {
+      "name": "Hazmat Pickaxe",
+      "shortname": "hazmat.pickaxe",
+      "id": 474510804,
+      "category": "Tool",
+      "icon": "https://cdn.rusthelp.com/images/public/pickaxe.png"
+    },
+    {
       "name": "Hazmat Plushy",
       "shortname": "hazmat.plushy",
       "id": 1578317134,
       "category": "Fun",
       "icon": "https://cdn.rusthelp.com/images/public/hazmat.plushy.png"
+    },
+    {
+      "name": "Hazmat Sheet Metal Door",
+      "shortname": "hazmat.door.hinged.metal",
+      "id": 518921775,
+      "category": "Construction",
+      "icon": "https://cdn.rusthelp.com/images/public/door.hinged.metal.png"
     },
     {
       "name": "Hazmat Suit",
@@ -5432,6 +5460,13 @@
       "icon": "https://cdn.rusthelp.com/images/public/note.png"
     },
     {
+      "name": "Nutcracker Face Mask",
+      "shortname": "hat.nutcracker",
+      "id": 890418251,
+      "category": "Attire",
+      "icon": "https://cdn.rusthelp.com/images/public/metal.facemask.png"
+    },
+    {
       "name": "NVGM Scientist Suit",
       "shortname": "hazmatsuit_scientist_nvgm",
       "id": 86840834,
@@ -6970,6 +7005,20 @@
       "id": 375473148,
       "category": "Misc",
       "icon": "https://cdn.rusthelp.com/images/public/scraptransportheli.png"
+    },
+    {
+      "name": "Sculptable Ice Rock",
+      "shortname": "rock.sculptable.ice",
+      "id": -1732699683,
+      "category": "Tool",
+      "icon": "https://cdn.rusthelp.com/images/public/sculpture.ice.png"
+    },
+    {
+      "name": "Sculptable Rock",
+      "shortname": "rock.sculptable",
+      "id": 740465448,
+      "category": "Tool",
+      "icon": "https://cdn.rusthelp.com/images/public/rock.png"
     },
     {
       "name": "Search Light",

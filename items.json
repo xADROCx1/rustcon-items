@@ -1,16 +1,9 @@
 {
-  "version": "2026-12-24",
-  "updated": "2026-12-24T23:37:39.183Z",
+  "version": "2027-01-01",
+  "updated": "2027-01-01T00:11:33.248Z",
   "source": "https://github.com/SzyMig/Rust-item-list-JSON",
   "count": 1328,
-  "added": [
-    "box.hazmat.large",
-    "hazmat.pickaxe",
-    "hazmat.door.hinged.metal",
-    "hat.nutcracker",
-    "rock.sculptable.ice",
-    "rock.sculptable"
-  ],
+  "added": [],
   "removed": [],
   "items": [
     {
